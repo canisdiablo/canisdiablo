@@ -3,9 +3,9 @@
 werecanine metalhead cringefreak
 
 NAME: lenny/luna
-PRONOUNS: he/him strictly
-AGE: 7teen
-SEXUALITY: on the aroace spectrum (demi and grey aroace)
+ PRONOUNS: he/him strictly
+ AGE: 7teen
+ SEXUALITY: on the aroace spectrum (demi and grey aroace)
 
 • i luv horror media, dogs, animatronic bands, batim/batdr, fnaf, postal, slendytubbies, sekaiju:woc, old cartoons, industrial & metal music, being in nature, drawing (horror art especially!!!), very occasionally cosplay
 • huge canine nerd, mainly those in the tribe Canini, ESPECIALLY its subtribe Canina!!
