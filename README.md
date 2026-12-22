@@ -1,4 +1,4 @@
-## wip
+## ABOUT ME
 
 werecanine metalhead cringefreak
 NAME: lenny/luna
