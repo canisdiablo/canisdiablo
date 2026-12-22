@@ -1,16 +1,17 @@
 ## wip
 
-<!--
-**canisdiablo/canisdiablo** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+werecanine metalhead cringefreak
+NAME: lenny/luna
+PRONOUNS: he/him strictly
+AGE: 7teen
+SEXUALITY: on the aroace spectrum (demi and grey aroace)
 
-Here are some ideas to get you started:
+• i luv horror media, dogs, animatronic bands, batim/batdr, fnaf, postal, slendytubbies, sekaiju:woc, old cartoons, industrial & metal music, being in nature, drawing (horror art especially!!!), very occasionally cosplay
+• huge canine nerd, mainly those in the tribe Canini, ESPECIALLY its subtribe Canina!!
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+things u should know
+• w2i, iwc preferably
+• im diagnosed autistic
+• ask me about dogs i LOVE talking about dogs they r my special interest
+• may come off as rude, i'm just very blunt
+• i don't add people i don't know well 
