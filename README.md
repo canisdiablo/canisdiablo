@@ -7,7 +7,13 @@ AGE: 8teen
 SEXUALITY: on the aroace spectrum (demi and grey aroace)  
 
 • i luv horror media, dogs, animatronic bands, batim/batdr, fnaf, postal, slendytubbies, sekaiju:woc, old cartoons, industrial & metal music, being in nature, drawing (horror art especially!!!), very occasionally cosplay  
-• huge canine nerd, mainly those in the tribe Canini, ESPECIALLY its subtribe Canina!!
+• huge canine nerd, mainly those in the tribe Canini, ESPECIALLY its subtribe Canina!!  
+
+<details>
+<summary>kinlist</summary>
+<ul><li>lenny from slendytubbies</li>
+<li>jack from dsaf</li></ul>
+</details>
 
 things u should know  
 • w2i, iwc preferably  
