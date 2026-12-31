@@ -15,3 +15,4 @@ things u should know
 • ask me about dogs i LOVE talking about dogs they r my special interest  
 • may come off as rude, i'm just very blunt  
 • i don't add people i don't know well  
+
