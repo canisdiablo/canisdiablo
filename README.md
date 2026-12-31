@@ -13,9 +13,9 @@ SEXUALITY: on the aroace spectrum (demi and grey aroace)
 <summary>kinlist</summary>
 • lenny from slendytubbies<br/>
 • funtime foxy from fnaf<br/>
-• jack from dsaf  
-• whisper the wolf from sonic  
-• ren hoek from ren & stimpy  
+• jack from dsaf<br/>
+• whisper the wolf from sonic<br/>
+• ren hoek from ren & stimpy<br/>
 • glam from metal family
 </details>
 
