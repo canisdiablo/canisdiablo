@@ -13,7 +13,7 @@ SEXUALITY: on the aroace spectrum (demi and grey aroace)
 <summary>kinlist</summary>
 <ul><li>lenny from slendytubbies</li>
 <li>jack from dsaf</li></ul>
-  <li>jack from dsaf</li></ul>
+<ul><li>lenny from slendytubbies</li>
 </details>
 
 things u should know  
